@@ -1,5 +1,0 @@
-site_name: Profile
-nav:
-  - index.md
-theme:
-  name: material
